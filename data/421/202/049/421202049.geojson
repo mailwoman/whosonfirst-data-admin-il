@@ -27,6 +27,13 @@
     "lbl:longitude":34.882543,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 293918: \"Peta\u1e96 Tiqva\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/293918"
+        }
+    ],
     "mps:latitude":32.095942,
     "mps:longitude":34.882543,
     "mz:hierarchy_label":1,
@@ -327,7 +334,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6693674,
+        "gn:id":293918,
         "gp:id":1968201,
         "qs_pg:id":218436,
         "wd:id":"Q190828",
@@ -352,7 +359,7 @@
         }
     ],
     "wof:id":421202049,
-    "wof:lastmodified":1690931982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petah Tikva",
     "wof:parent_id":1108720821,
     "wof:placetype":"locality",

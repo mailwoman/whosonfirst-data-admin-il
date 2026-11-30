@@ -17,6 +17,20 @@
     "lbl:longitude":34.783553,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125955239 name=Ben Gurion International Airport language=khm privateuse=preferred: \"Ben Gurion International Airport is an airport near Lod, 15 km from Tel Aviv, not a name of the city.\"",
+            "property":"name:khm_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125955239 name=Ben Gurion International Airport language=lao privateuse=preferred: \"Ben Gurion International Airport is an airport near Lod, 15 km from Tel Aviv, not a name of the city.\"",
+            "property":"name:lao_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names(id=85903139, name='\u05ea\u05dc \u05d0\u05d1\u05d9\u05d1', language='heb', privateuse='variant'): \"\u05ea\u05dc \u05d0\u05d1\u05d9\u05d1\"",
+            "property":"name:heb_x_variant"
+        }
+    ],
     "mps:latitude":32.066455,
     "mps:longitude":34.783553,
     "mz:hierarchy_label":1,
@@ -186,7 +200,8 @@
         "\u05ea\u05dc \u05d0\u05d1\u05d9\u05d1-\u05d9\u05e4\u05d5"
     ],
     "name:heb_x_variant":[
-        "\u05ea\u05dc\u05be\u05d0\u05d1\u05d9\u05d1\u2013\u05d9\u05e4\u05d5"
+        "\u05ea\u05dc\u05be\u05d0\u05d1\u05d9\u05d1\u2013\u05d9\u05e4\u05d5",
+        "\u05ea\u05dc \u05d0\u05d1\u05d9\u05d1"
     ],
     "name:hin_x_preferred":[
         "\u0924\u0947\u0932 \u0905\u0935\u0940\u0935"
@@ -251,9 +266,6 @@
     "name:kcg_x_preferred":[
         "Tel A\u0331vip"
     ],
-    "name:khm_x_preferred":[
-        "Ben Gurion International Airport"
-    ],
     "name:kin_x_preferred":[
         "Tel Aviv"
     ],
@@ -268,9 +280,6 @@
     ],
     "name:lad_x_preferred":[
         "Tel Aviv"
-    ],
-    "name:lao_x_preferred":[
-        "Ben Gurion International Airport"
     ],
     "name:lat_x_preferred":[
         "Telavivum"
@@ -661,7 +670,7 @@
         }
     ],
     "wof:id":1125955239,
-    "wof:lastmodified":1690932066,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Tel Aviv",
     "wof:parent_id":1108720837,

@@ -12,6 +12,12 @@
     "iso:country":"IL",
     "lbl:bbox":"34.84167,32.07028,34.85167,32.08028",
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1108720821 name=Petah Tiqwa: \"Givat Shmuel is a separate city bordering Bnei Brak and Petah Tikva, not part of the Petah Tikva municipality.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":15.0,
@@ -147,10 +153,9 @@
     "src:population":"quattroshapes",
     "wd:wordcount":603,
     "wof:belongsto":[
+        85632315,
         85672541,
         102191569,
-        85632315,
-        421202049,
         1108720821
     ],
     "wof:breaches":[],
@@ -168,15 +173,14 @@
             "continent_id":102191569,
             "country_id":85632315,
             "county_id":1108720821,
-            "locality_id":421202049,
             "neighbourhood_id":1376877803,
             "region_id":85672541
         }
     ],
     "wof:id":1376877803,
-    "wof:lastmodified":1690931952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Givat Shemu'el",
-    "wof:parent_id":421202049,
+    "wof:parent_id":1108720821,
     "wof:placetype":"neighbourhood",
     "wof:population":18500,
     "wof:population_rank":6,

@@ -13,6 +13,12 @@
     "lbl:bbox":"34.40277,30.86536,34.44277,30.90536",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8738952396371: \"71092718-dc20-4a67-acb3-64d9b0d86d52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -88,6 +94,7 @@
     "wof:concordances":{
         "gn:id":294016,
         "gp:id":1968197,
+        "ovtr:id":"71092718-dc20-4a67-acb3-64d9b0d86d52",
         "qs_pg:id":394101,
         "wd:id":"Q4821629",
         "wk:page":"Auja al-Hafir"
@@ -105,7 +112,7 @@
         }
     ],
     "wof:id":421176733,
-    "wof:lastmodified":1690932056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizzana",
     "wof:parent_id":1108720817,
     "wof:placetype":"locality",

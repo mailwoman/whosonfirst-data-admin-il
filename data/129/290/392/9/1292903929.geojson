@@ -26,6 +26,12 @@
     "lbl:bbox":"35.11609,32.75168,35.15609,32.79168",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394252736870: \"2a339ac7-1f16-4369-9049-b9fef40ee2da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9998041
+        "gn:id":9998041,
+        "ovtr:id":"2a339ac7-1f16-4369-9049-b9fef40ee2da"
     },
     "wof:country":"IL",
     "wof:geomhash":"3cfac210a9341f643244f93ee9ecec3a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1292903929,
-    "wof:lastmodified":1566680575,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hawalid",
     "wof:parent_id":1108720835,
     "wof:placetype":"locality",
